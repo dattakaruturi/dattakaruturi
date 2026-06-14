@@ -43,6 +43,7 @@ front end, AI/ML systems under the hood. Always learning, always shipping.
 - 🌐 More about me at **[dattakaruturi.com](https://dattakaruturi.com)**
 - 🌱 Currently leveling up my full-stack & AI engineering
 - 💬 Ask me about TypeScript, React/Next.js, Python, and AI tooling
+- ⚡ Fun fact: I like shipping fast and learning faster
 
 ---
 
